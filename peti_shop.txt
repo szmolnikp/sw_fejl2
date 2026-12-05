@@ -8,3 +8,5 @@ TANK
 RAKETA
 kajapia
 beer
+szemeteszsak
+deo
