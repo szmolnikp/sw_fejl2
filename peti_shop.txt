@@ -1,5 +1,6 @@
 kocsonya
 porkolt
 spaghetti
-lada
-trabant
+Lada
+Trabant
+Mercedes
