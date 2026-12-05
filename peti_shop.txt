@@ -9,3 +9,4 @@ RAKETA
 kajapia
 beer
 sampon
+deo
