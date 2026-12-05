@@ -4,3 +4,5 @@ spaghetti
 Lada
 Trabant
 Mercedes
+TANK
+RAKETA
